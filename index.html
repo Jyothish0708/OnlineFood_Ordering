@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Food Delivery System</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+            text-align: center;
+        }
+
+        header {
+            background-color: firebrick;
+            color: white;
+            padding: 20px;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        p {
+            margin: 10px;
+        }
+
+        button {
+            background-color: firebrick;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            cursor: pointer;
+            border-radius: 5px;
+            margin: 20px;
+        }
+
+        button:hover {
+            background-color: darkred;
+        }
+
+        #restaurantList {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            padding: 20px;
+        }
+
+        .restaurant {
+            background-color: white;
+            width: 180px;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .restaurant h2 {
+            color: firebrick;
+            font-size: 18px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Online Food Delivery System</h1>
+        <p>Discover Delicious Food Near You!</p>
+    </header>
+
+    <button id="loadBtn">Load Restaurants</button>
+
+    <div id="restaurantList"></div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
